@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Aplikasi Praktikum</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= LOGIN PAGE ================= -->
+<div id="loginPage" class="login-page">
+    <div class="login-card">
+        <h2>Login Aplikasi</h2>
+
+        <input type="text" id="user" placeholder="Username">
+        <input type="password" id="pass" placeholder="Password">
+
+        <button onclick="login()">Masuk</button>
+    </div>
+</div>
+
+<!-- ================ MAIN PAGE ================ -->
+<div id="mainPage" class="hidden main-container">
+
+    <section>
+        <h2>Chat Message</h2>
+
+        <div id="chatBox" class="chat-box"></div>
+
+        <div class="chat-input">
+            <input type="text" id="message" placeholder="Ketik pesan...">
+            <button onclick="sendMessage()">Kirim</button>
+        </div>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Image Picker</h2>
+
+        <select id="imageSelect" onchange="pickImage()">
+            <option value="">Pilih Gambar...</option>
+            <option value="1.jpg">Gambar 1</option>
+            <option value="2.jpg">Gambar 2</option>
+            <option value="3.jpg">Gambar 3</option>
+            <option value="4.jpg">Gambar 4</option>
+            <option value="5.jpg">Gambar 5</option>
+        </select>
+
+        <div class="image-preview">
+            <img id="previewImage">
+        </div>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
